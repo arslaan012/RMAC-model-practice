@@ -1,0 +1,9 @@
+DROP TABLE IF EXISTS userRegistry;
+
+CREATE TABLE userRegistry(
+    id SERIAL PRIMARY KEY,
+    uName VARCHAR(255) NOT NULL,
+    uEmail VARCHAR(255) UNIQUE NOT NULL,
+    uPass TEXT NOT NULL,
+    uRole VARCHAR(255) NOT NULL
+);
